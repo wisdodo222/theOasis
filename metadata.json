@@ -1,0 +1,6 @@
+{
+  "name": "the_Oasis",
+  "description": "Your Guide to Living Your Best Life - Discover practical guidance on health, money, and family designed to help you thrive every day.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
